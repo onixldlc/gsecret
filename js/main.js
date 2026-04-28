@@ -2,7 +2,7 @@
  * Main entry point — wires up DOM events to the decoder, scanner, and UI.
  */
 
-(function () {
+document.addEventListener('DOMContentLoaded', () => {
   // ── Decode pipeline ────────────────────────────────────
   function decodeAndRender(url) {
     try {
@@ -67,4 +67,4 @@
   document.getElementById('stopBtn').addEventListener('click', () => {
     Scanner.stopCameraScan();
   });
-})();
+});
