@@ -1,0 +1,156 @@
+/* ─── Base ─────────────────────────────────────────────── */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: sans-serif;
+  font-size: 14px;
+  background: #1a1a1a;
+  color: #d4d4d4;
+  padding: 24px 20px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #f0f0f0;
+}
+
+p.sub {
+  font-size: 0.8rem;
+  color: #777;
+  margin-bottom: 16px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 16px 0;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+/* ─── Form controls ────────────────────────────────────── */
+textarea {
+  width: 100%;
+  background: #111;
+  border: 1px solid #333;
+  color: #d4d4d4;
+  font-family: monospace;
+  font-size: 0.78rem;
+  padding: 8px;
+  resize: vertical;
+  min-height: 72px;
+  border-radius: 3px;
+  outline: none;
+}
+textarea:focus { border-color: #555; }
+textarea::placeholder { color: #444; }
+
+button {
+  margin-top: 6px;
+  padding: 5px 14px;
+  font-size: 0.8rem;
+  background: #2a2a2a;
+  color: #d4d4d4;
+  border: 1px solid #444;
+  border-radius: 3px;
+  cursor: pointer;
+}
+button:hover { background: #333; }
+
+/* ─── Dropzone ─────────────────────────────────────────── */
+#dropzone {
+  border: 1px dashed #444;
+  border-radius: 3px;
+  padding: 28px 20px;
+  text-align: center;
+  color: #666;
+  font-size: 0.8rem;
+  cursor: pointer;
+  background: #111;
+  transition: border-color 0.15s, color 0.15s;
+  line-height: 1.8;
+}
+#dropzone:hover, #dropzone.dragover { border-color: #888; color: #aaa; }
+#fileInput { display: none; }
+
+/* ─── html5-qrcode camera UI dark-theme overrides ──────── */
+#reader {
+  margin-top: 8px;
+  border: 1px solid #333;
+  border-radius: 3px;
+  background: #000;
+}
+#reader * { color: #d4d4d4 !important; }
+#reader img { filter: invert(0.85); }
+#reader select, #reader button {
+  background: #2a2a2a !important;
+  color: #d4d4d4 !important;
+  border: 1px solid #444 !important;
+  border-radius: 3px !important;
+  padding: 4px 10px !important;
+  font-size: 0.78rem !important;
+}
+
+/* ─── Results ──────────────────────────────────────────── */
+#results { margin-top: 20px; }
+
+#results p.placeholder {
+  color: #555;
+  font-size: 0.8rem;
+}
+
+.acc {
+  border: 1px solid #333;
+  border-radius: 3px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #111;
+}
+
+.acc-name {
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: #e0e0e0;
+}
+
+.acc-issuer {
+  font-size: 0.72rem;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.secret-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: monospace;
+  font-size: 0.78rem;
+}
+
+.secret-val {
+  color: #a8e6c0;
+  word-break: break-all;
+  flex: 1;
+}
+
+.copy-btn {
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  margin-top: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.err {
+  color: #e06060;
+  font-size: 0.8rem;
+  margin-top: 8px;
+}

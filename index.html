@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Google Authenticator Export to OTP Secrets</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<h1>Google Authenticator Export to OTP Secrets</h1>
+<p class="sub">Paste the migration URL, upload/paste a QR screenshot, or use your camera. Everything runs locally.</p>
+
+<hr>
+
+<div class="section-label">Paste otpauth-migration:// URL</div>
+<textarea id="urlInput" placeholder="otpauth-migration://offline?data=..."></textarea>
+<button id="extractBtn">Extract</button>
+
+<hr>
+
+<div class="section-label">Upload or paste a QR code image</div>
+<div id="dropzone">
+  Click to upload · or paste an image (Ctrl+V) · or drag &amp; drop
+</div>
+<input type="file" id="fileInput" accept="image/*">
+
+<hr>
+
+<div class="section-label">Or scan with camera</div>
+<button id="startBtn">Start Camera</button>
+<button id="stopBtn" style="display:none">Stop Camera</button>
+<div id="reader" style="display:none; width: 100%;"></div>
+
+<div id="results">
+  <hr>
+  <p class="placeholder">Results will appear here.</p>
+</div>
+
+<!-- Hidden div used for the Html5Qrcode file-scan library -->
+<div id="reader-file" style="display:none;"></div>
+
+<!-- External library: html5-qrcode (same as the reference site) -->
+<script src="./js/lib/html5-qrcode.js" type="text/javascript"></script>
+
+<!-- App scripts (loaded in dependency order) -->
+<script src="./js/protobuf.js"></script>
+<script src="./js/migration-decoder.js"></script>
+<script src="./js/ui.js"></script>
+<script src="./js/scanner.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>
